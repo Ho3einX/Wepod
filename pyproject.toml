@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wepod"
+version = "0.1.0"
+description = "Async Python client for the Wepod (Pasargad digital bank) API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ho3einX" }]
+keywords = ["wepod", "pasargad", "dotin", "bank", "async", "api", "iran"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: AsyncIO",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = ["httpx[http2]>=0.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-asyncio>=0.21", "respx>=0.20"]
+
+[project.urls]
+Homepage = "https://github.com/Ho3einX/Wepod"
+Repository = "https://github.com/Ho3einX/Wepod"
+
+[tool.setuptools]
+packages = ["wepod"]
+
+[tool.setuptools.package-data]
+wepod = ["resources/*.png"]
